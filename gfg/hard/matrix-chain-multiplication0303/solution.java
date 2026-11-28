@@ -1,23 +1,22 @@
 class Solution {
-    public int matrixMultiplication(int arr[]) {
+    static int matrixMultiplication(int arr[]) {
         int n = arr.length;
+        // dp[i][j] = minimum multiplications to multiply matrices from i to j
         int[][] dp = new int[n][n];
 
+        // len = chain length (2 se n-1 tak)
         for (int len = 2; len < n; len++) {
-            for (int i = 1; i + len - 1 < n; i++) {
+            for (int i = 1; i < n - len + 1; i++) {
                 int j = i + len - 1;
                 dp[i][j] = Integer.MAX_VALUE;
 
                 for (int k = i; k < j; k++) {
-                    int cost = dp[i][k]
-                             + dp[k + 1][j]
+                    int cost = dp[i][k] + dp[k + 1][j] 
                              + arr[i - 1] * arr[k] * arr[j];
-
                     dp[i][j] = Math.min(dp[i][j], cost);
                 }
             }
         }
-
         return dp[1][n - 1];
     }
 }
