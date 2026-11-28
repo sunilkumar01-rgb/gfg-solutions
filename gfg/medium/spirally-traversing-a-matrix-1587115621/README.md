@@ -36,50 +36,50 @@ Explanation: Applying same technique as shown above, output will be [32, 44, 27,
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-10-29T20:12:38.040Z  
+**Submitted:** 2026-11-28T17:10:11.319Z  
 
 ```java
+import java.util.ArrayList;
+
 class Solution {
     public ArrayList<Integer> spirallyTraverse(int[][] mat) {
-        ArrayList<Integer> result = new ArrayList<>();
+        ArrayList<Integer> ans = new ArrayList<>();
+        if (mat == null || mat.length == 0) return ans;
 
-        int top = 0;
-        int bottom = mat.length - 1;
-        int left = 0;
-        int right = mat[0].length - 1;
+        int top = 0, bottom = mat.length - 1;
+        int left = 0, right = mat[0].length - 1;
 
         while (top <= bottom && left <= right) {
-
-            // 1. Left to Right
+            // Top row
             for (int i = left; i <= right; i++) {
-                result.add(mat[top][i]);
+                ans.add(mat[top][i]);
             }
             top++;
 
-            // 2. Top to Bottom
+            // Right column
             for (int i = top; i <= bottom; i++) {
-                result.add(mat[i][right]);
+                ans.add(mat[i][right]);
             }
             right--;
 
-            // 3. Right to Left
+            // Bottom row (check if top <= bottom to avoid duplicates)
             if (top <= bottom) {
                 for (int i = right; i >= left; i--) {
-                    result.add(mat[bottom][i]);
+                    ans.add(mat[bottom][i]);
                 }
                 bottom--;
             }
 
-            // 4. Bottom to Top
+            // Left column (check if left <= right to avoid duplicates)
             if (left <= right) {
                 for (int i = bottom; i >= top; i--) {
-                    result.add(mat[i][left]);
+                    ans.add(mat[i][left]);
                 }
                 left++;
             }
         }
 
-        return result;
+        return ans;
     }
 }
 ```
