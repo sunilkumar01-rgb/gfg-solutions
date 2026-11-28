@@ -29,7 +29,7 @@ Explanation: For query[0], the answer is 0. For query[1], there are two numbers 
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-28T17:08:44.355Z  
+**Submitted:** 2026-11-28T17:09:04.214Z  
 
 ```java
 import java.util.*;
