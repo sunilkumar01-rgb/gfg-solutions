@@ -58,8 +58,8 @@ Output: 72
 
 **Language:** Java  
 **Runtime:** 43 ms (beats 36.04%)  
-**Memory:** 70.1 MB (beats 5.30%)  
-**Submitted:** 2026-11-28T13:32:53.433Z  
+**Memory:** 69.9 MB (beats 5.30%)  
+**Submitted:** 2026-11-28T17:11:37.758Z  
 
 ```java
 import java.util.*;
