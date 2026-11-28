@@ -40,9 +40,9 @@ Explanation: You cannot find a way to form a square with all the matchsticks.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 7 ms (beats 78.77%)  
-**Memory:** 42.7 MB (beats 65.43%)  
-**Submitted:** 2026-11-28T17:05:29.850Z  
+**Runtime:** 8 ms (beats 63.70%)  
+**Memory:** 42.6 MB (beats 78.04%)  
+**Submitted:** 2026-11-28T17:11:41.879Z  
 
 ```java
 import java.util.Arrays;
