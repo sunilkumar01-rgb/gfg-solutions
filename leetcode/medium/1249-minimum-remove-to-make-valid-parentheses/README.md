@@ -54,9 +54,9 @@ Explanation: An empty string is also valid.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 26 ms (beats 19.36%)  
-**Memory:** 47.3 MB (beats 25.35%)  
-**Submitted:** 2026-11-29T17:18:07.519Z  
+**Runtime:** 24 ms (beats 27.88%)  
+**Memory:** 47.1 MB (beats 38.55%)  
+**Submitted:** 2026-11-29T17:24:59.477Z  
 
 ```java
 import java.util.*;
