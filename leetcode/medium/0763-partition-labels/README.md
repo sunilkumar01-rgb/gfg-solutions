@@ -45,8 +45,8 @@ Output: [10]
 
 **Language:** Java  
 **Runtime:** 5 ms (beats 85.84%)  
-**Memory:** 43.2 MB (beats 61.51%)  
-**Submitted:** 2026-11-29T17:26:17.410Z  
+**Memory:** 43.2 MB (beats 54.94%)  
+**Submitted:** 2026-11-29T17:26:50.982Z  
 
 ```java
 import java.util.ArrayList;
