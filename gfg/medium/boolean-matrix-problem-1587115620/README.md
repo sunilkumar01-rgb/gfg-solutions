@@ -4,7 +4,7 @@
 
 ## Problem
 
-Given a boolean matrix  **mat[],**  where each cell contains either 0 or 1, modify it such that if a matrix cell matrix[i][j] is 1 then all the cells in its ith row and jth column will become 1.
+Given a boolean matrix  **mat[][],**  where each cell contains either 0 or 1, modify it such that if a matrix cell matrix[i][j] is 1 then all the cells in its ith row and jth column will become 1.
 
  **Examples:** 
 
@@ -26,49 +26,37 @@ Output: [[0, 0], [0, 0]]
 Explanation: There is no cell that contains 1, so mat[] will remain the same.
 ```
 
- **Constraints:** 
-1 ≤ mat.size(), mat[0].size() ≤ 103
-0 ≤ mat[i][j] ≤ 1
-
 ## Solution
 
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-10-14T08:38:58.335Z  
+**Submitted:** 2026-11-30T17:34:48.185Z  
 
 ```java
 class Solution {
-    void booleanMatrix(int mat[][]) {
-       // code here
-        int m = mat.length;
-                int n = mat[0].length;
+    void booleanMatrix(int matrix[][]) {
+        int r = matrix.length;
+        int c = matrix[0].length;
+        boolean[] row = new boolean[r];
+        boolean[] col = new boolean[c];
 
-                boolean[] row = new boolean[m];
-                boolean[] col = new boolean[n];
-
-                //Find  ones
-                for (int i = 0; i < m; i++) {
-                    for (int j = 0; j < n; j++) {
-
-                        if (mat[i][j] == 1) {
-                            row[i] = true;
-                            col[j] = true;
-                        }
-                    }
+        for (int i = 0; i < r; i++) {
+            for (int j = 0; j < c; j++) {
+                if (matrix[i][j] == 1) {
+                    row[i] = true;
+                    col[j] = true;
                 }
+            }
+        }
 
-                //  required elements to one
-                for (int i = 0; i < m; i++) {
-                    for (int j = 0; j < n; j++) {
-
-                        if (row[i] || col[j]) {
-                            mat[i][j] = 1;
-                        }
-                    }
+        for (int i = 0; i < r; i++) {
+            for (int j = 0; j < c; j++) {
+                if (row[i] || col[j]) {
+                    matrix[i][j] = 1;
                 }
-
-
+            }
+        }
     }
 }
 ```
