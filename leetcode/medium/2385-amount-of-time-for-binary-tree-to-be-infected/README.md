@@ -51,9 +51,9 @@ Explanation: At minute 0, the only node in the tree is infected so we return 0.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 121 ms (beats 22.07%)  
-**Memory:** 180.8 MB (beats 5.02%)  
-**Submitted:** 2026-11-30T17:40:57.461Z  
+**Runtime:** 126 ms (beats 17.14%)  
+**Memory:** 181 MB (beats 5.02%)  
+**Submitted:** 2026-11-30T17:41:04.324Z  
 
 ```java
 import java.util.*;
