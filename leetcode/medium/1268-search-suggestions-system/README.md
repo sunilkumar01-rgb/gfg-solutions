@@ -50,8 +50,8 @@ Explanation: The only word "havana" will be always suggested while typing the se
 
 **Language:** Java  
 **Runtime:** 8 ms (beats 98.92%)  
-**Memory:** 49.2 MB (beats 60.78%)  
-**Submitted:** 2026-11-30T17:40:20.405Z  
+**Memory:** 49.1 MB (beats 60.78%)  
+**Submitted:** 2026-11-30T17:41:11.061Z  
 
 ```java
 import java.util.*;
