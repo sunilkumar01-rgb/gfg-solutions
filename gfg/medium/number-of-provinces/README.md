@@ -22,28 +22,29 @@ Explanation:
 
 ```
 
- **Constraints:** 
-1 ≤ V ≤ 10^4
-
 ## Solution
 
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-10-18T04:35:09.521Z  
+**Submitted:** 2026-11-30T17:38:48.798Z  
 
 ```java
+import java.util.ArrayList;
+
 class Solution {
-    public int countConnected(int V, ArrayList<ArrayList<Integer>> edges) {
+    int countConnected(int V, ArrayList<ArrayList<Integer>> edges) {
         ArrayList<ArrayList<Integer>> adj = new ArrayList<>();
         for (int i = 0; i < V; i++) {
             adj.add(new ArrayList<>());
         }
 
-        // edges list ko adjacency list me convert karo
+        // Edges list ko adjacency list me convert karo
         for (ArrayList<Integer> edge : edges) {
-            adj.get(edge.get(0)).add(edge.get(1));
-            adj.get(edge.get(1)).add(edge.get(0));
+            int u = edge.get(0);
+            int v = edge.get(1);
+            adj.get(u).add(v);
+            adj.get(v).add(u);
         }
 
         boolean[] visited = new boolean[V];
