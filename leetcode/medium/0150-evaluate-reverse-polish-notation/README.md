@@ -64,9 +64,9 @@ Explanation: ((10  *(6 / ((9 + 3)*  -11))) + 17) + 5
 ## Solution
 
 **Language:** Java  
-**Runtime:** 6 ms (beats 90.49%)  
-**Memory:** 44.8 MB (beats 71.97%)  
-**Submitted:** 2026-12-01T17:21:01.836Z  
+**Runtime:** 7 ms (beats 53.01%)  
+**Memory:** 44.9 MB (beats 48.89%)  
+**Submitted:** 2026-12-01T17:21:37.559Z  
 
 ```java
 import java.util.Stack;
