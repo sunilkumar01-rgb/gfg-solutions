@@ -34,9 +34,11 @@ Explanation: The array can be modified as [3+k, 9+k, 12-k, 16-k, 20-k] = [6, 12,
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-10-11T17:40:11.139Z  
+**Submitted:** 2026-12-01T17:23:17.726Z  
 
 ```java
+import java.util.Arrays;
+
 class Solution {
     int getMinDiff(int[] arr, int k) {
         int n = arr.length;
@@ -50,11 +52,10 @@ class Solution {
             int min = Math.min(smallest, arr[i + 1] - k);
             int max = Math.max(largest, arr[i] + k);
 
-            if (min < 0) continue;
+            if (min < 0) continue; // Height negative nahi ho sakti
 
             ans = Math.min(ans, max - min);
         }
-
         return ans;
     }
 }
