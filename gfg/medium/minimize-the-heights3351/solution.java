@@ -1,3 +1,5 @@
+import java.util.Arrays;
+
 class Solution {
     int getMinDiff(int[] arr, int k) {
         int n = arr.length;
@@ -11,11 +13,10 @@ class Solution {
             int min = Math.min(smallest, arr[i + 1] - k);
             int max = Math.max(largest, arr[i] + k);
 
-            if (min < 0) continue;
+            if (min < 0) continue; // Height negative nahi ho sakti
 
             ans = Math.min(ans, max - min);
         }
-
         return ans;
     }
 }
