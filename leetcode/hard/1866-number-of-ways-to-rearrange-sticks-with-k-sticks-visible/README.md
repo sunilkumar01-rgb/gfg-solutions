@@ -54,8 +54,8 @@ Explanation: There are 647427950 (mod 109 + 7) ways to rearrange the sticks such
 
 **Language:** Java  
 **Runtime:** 29 ms (beats 71.80%)  
-**Memory:** 78.4 MB (beats 24.10%)  
-**Submitted:** 2026-12-02T17:27:22.727Z  
+**Memory:** 78.4 MB (beats 21.03%)  
+**Submitted:** 2026-12-02T17:29:53.637Z  
 
 ```java
 class Solution {
