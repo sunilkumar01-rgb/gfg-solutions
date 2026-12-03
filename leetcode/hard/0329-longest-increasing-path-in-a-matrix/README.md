@@ -10,8 +10,6 @@ From each cell, you can either move in four directions: left, right, up, or down
 
  
 
-Original
-Java
  **Example 1:** 
 
 ```
@@ -50,9 +48,9 @@ Output: 1
 ## Solution
 
 **Language:** Java  
-**Runtime:** 9 ms (beats 63.81%)  
-**Memory:** 47.3 MB (beats 21.38%)  
-**Submitted:** 2026-12-03T16:36:22.473Z  
+**Runtime:** 10 ms (beats 34.69%)  
+**Memory:** 47.4 MB (beats 10.77%)  
+**Submitted:** 2026-12-03T16:36:55.613Z  
 
 ```java
 class Solution {
