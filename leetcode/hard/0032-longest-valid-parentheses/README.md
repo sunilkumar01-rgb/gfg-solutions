@@ -46,9 +46,9 @@ Output: 0
 ## Solution
 
 **Language:** Java  
-**Runtime:** 5 ms (beats 71.65%)  
-**Memory:** 47 MB (beats 14.46%)  
-**Submitted:** 2026-12-04T17:55:13.586Z  
+**Runtime:** 7 ms (beats 11.12%)  
+**Memory:** 46.8 MB (beats 26.32%)  
+**Submitted:** 2026-12-04T17:55:20.028Z  
 
 ```java
 import java.util.Stack;
