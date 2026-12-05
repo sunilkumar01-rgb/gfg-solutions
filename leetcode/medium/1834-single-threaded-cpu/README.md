@@ -64,9 +64,9 @@ Explanation: The events go as follows:
 ## Solution
 
 **Language:** Java  
-**Runtime:** 158 ms (beats 73.82%)  
+**Runtime:** 174 ms (beats 31.12%)  
 **Memory:** 286.4 MB (beats 5.14%)  
-**Submitted:** 2026-12-05T10:05:12.772Z  
+**Submitted:** 2026-12-05T10:05:35.600Z  
 
 ```java
 import java.util.Arrays;
