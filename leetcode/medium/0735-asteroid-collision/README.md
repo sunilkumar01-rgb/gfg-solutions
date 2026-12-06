@@ -62,8 +62,8 @@ Explanation: The asteroid -6 makes the asteroid 3 and 5 explode, and then contin
 
 **Language:** Java  
 **Runtime:** 5 ms (beats 66.86%)  
-**Memory:** 46.3 MB (beats 69.30%)  
-**Submitted:** 2026-12-06T05:47:44.042Z  
+**Memory:** 46.3 MB (beats 79.84%)  
+**Submitted:** 2026-12-06T05:49:09.121Z  
 
 ```java
 import java.util.Stack;
