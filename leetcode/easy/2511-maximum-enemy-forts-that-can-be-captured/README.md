@@ -56,7 +56,7 @@ Explanation: Since no enemy fort can be captured, 0 is returned.
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
 **Memory:** 42.8 MB (beats 49.23%)  
-**Submitted:** 2026-12-06T05:48:24.198Z  
+**Submitted:** 2026-12-06T05:48:30.660Z  
 
 ```java
 class Solution {
@@ -86,6 +86,7 @@ class Solution {
         return maxCaptured;
     }
 }
+
 ```
 
 ---
