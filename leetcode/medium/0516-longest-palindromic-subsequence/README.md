@@ -40,9 +40,9 @@ Explanation: One possible longest palindromic subsequence is "bb".
 ## Solution
 
 **Language:** Java  
-**Runtime:** 37 ms (beats 64.51%)  
-**Memory:** 63.8 MB (beats 27.54%)  
-**Submitted:** 2026-12-07T13:30:46.115Z  
+**Runtime:** 36 ms (beats 67.38%)  
+**Memory:** 63.7 MB (beats 27.54%)  
+**Submitted:** 2026-12-07T13:32:16.057Z  
 
 ```java
 class Solution {
