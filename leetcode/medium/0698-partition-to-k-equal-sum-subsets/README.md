@@ -38,9 +38,9 @@ Output: false
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1283 ms (beats 18.27%)  
-**Memory:** 42.9 MB (beats 37.20%)  
-**Submitted:** 2026-12-08T17:45:11.972Z  
+**Runtime:** 1409 ms (beats 15.15%)  
+**Memory:** 42.2 MB (beats 94.40%)  
+**Submitted:** 2026-12-08T17:45:38.575Z  
 
 ```java
 import java.util.Arrays;
