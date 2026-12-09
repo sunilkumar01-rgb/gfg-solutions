@@ -37,24 +37,20 @@ From 1 to 2 shortest distance should be 3 by following path 1 -> 0 -> 2
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-01T15:39:10.156Z  
+**Submitted:** 2026-12-09T14:12:43.909Z  
 
 ```java
 class Solution {
     public void floydWarshall(int[][] dist) {
         int n = dist.length;
 
+        // Floyd Warshall Logic: Har node k ko intermediate banao
         for (int k = 0; k < n; k++) {
             for (int i = 0; i < n; i++) {
                 for (int j = 0; j < n; j++) {
-
-                    if (dist[i][k] != 100000000 &&
-                        dist[k][j] != 100000000) {
-
-                        dist[i][j] = Math.min(
-                            dist[i][j],
-                            dist[i][k] + dist[k][j]
-                        );
+                    // Agar current path infinity nahi hai aur naya path chhota hai
+                    if (dist[i][k] != 100000000 && dist[k][j] != 100000000) {
+                        dist[i][j] = Math.min(dist[i][j], dist[i][k] + dist[k][j]);
                     }
                 }
             }
