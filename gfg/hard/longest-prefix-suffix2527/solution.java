@@ -1,9 +1,9 @@
-
 class Solution {
     public int getLPSLength(String s) {
         int n = s.length();
-        int[] lps = new int[n];
+        if (n == 0) return 0;
 
+        int[] lps = new int[n];
         int len = 0;
         int i = 1;
 
