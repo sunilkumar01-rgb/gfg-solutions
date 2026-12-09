@@ -33,15 +33,15 @@ Explanation: "aaa" is the longest prefix and suffix.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-10-22T16:39:43.713Z  
+**Submitted:** 2026-12-09T14:10:04.984Z  
 
 ```java
-
 class Solution {
     public int getLPSLength(String s) {
         int n = s.length();
-        int[] lps = new int[n];
+        if (n == 0) return 0;
 
+        int[] lps = new int[n];
         int len = 0;
         int i = 1;
 
@@ -63,7 +63,6 @@ class Solution {
         return lps[n - 1];
     }
 }
-
 ```
 
 ---
