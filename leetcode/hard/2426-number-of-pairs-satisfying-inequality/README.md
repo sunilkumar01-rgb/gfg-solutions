@@ -51,9 +51,9 @@ Since there does not exist any pair that satisfies the conditions, we return 0.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 59 ms (beats 46.91%)  
-**Memory:** 81.2 MB (beats 50.62%)  
-**Submitted:** 2026-12-09T14:05:59.778Z  
+**Runtime:** 47 ms (beats 51.85%)  
+**Memory:** 81.2 MB (beats 53.09%)  
+**Submitted:** 2026-12-09T14:17:20.407Z  
 
 ```java
 class Solution {
