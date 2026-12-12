@@ -43,9 +43,9 @@ Hence, we return false.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 27 ms (beats 32.04%)  
-**Memory:** 47.4 MB (beats 75.30%)  
-**Submitted:** 2026-12-12T16:53:39.230Z  
+**Runtime:** 25 ms (beats 43.41%)  
+**Memory:** 47.1 MB (beats 94.76%)  
+**Submitted:** 2026-12-12T17:17:51.032Z  
 
 ```java
 import java.util.HashSet;
