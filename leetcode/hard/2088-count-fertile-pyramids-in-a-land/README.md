@@ -71,7 +71,7 @@ The total number of plots is 7 + 6 = 13.
 **Language:** Java  
 **Runtime:** 9 ms (beats 94.74%)  
 **Memory:** 68.1 MB (beats 65.79%)  
-**Submitted:** 2026-12-14T15:39:43.973Z  
+**Submitted:** 2026-12-14T15:40:02.773Z  
 
 ```java
 class Solution {
