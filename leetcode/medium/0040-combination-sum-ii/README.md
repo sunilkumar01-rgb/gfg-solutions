@@ -51,9 +51,9 @@ Output:
 ## Solution
 
 **Language:** Java  
-**Runtime:** 5 ms (beats 99.46%)  
-**Memory:** 44.3 MB (beats 95.06%)  
-**Submitted:** 2026-12-15T05:52:38.732Z  
+**Runtime:** 6 ms (beats 86.25%)  
+**Memory:** 45.1 MB (beats 13.97%)  
+**Submitted:** 2026-12-15T05:53:42.166Z  
 
 ```java
 import java.util.ArrayList;
