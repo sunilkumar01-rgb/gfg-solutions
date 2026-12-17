@@ -44,8 +44,8 @@ Hence, we return false.
 
 **Language:** Java  
 **Runtime:** 25 ms (beats 43.41%)  
-**Memory:** 47.1 MB (beats 94.76%)  
-**Submitted:** 2026-12-12T17:17:51.032Z  
+**Memory:** 46.8 MB (beats 98.50%)  
+**Submitted:** 2026-12-12T17:18:15.946Z  
 
 ```java
 import java.util.HashSet;
