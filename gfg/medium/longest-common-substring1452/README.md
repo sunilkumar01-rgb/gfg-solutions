@@ -1,39 +1,17 @@
-# Longest Common Substring
+# longest-common-substring1452
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
 ## Problem
 
-Given two strings  **s1**  and  **s2**, determine the length of the  **longest substring**  that appears in both strings.
-
- **Examples:** 
-
-```
-Input: s1 = "ABCDGH", s2 = "ACDGHR"
-Output: 4
-Explanation: The longest common substring is "CDGH" with a length of 4.
-
-```
-
-```
-Input: s1 = "abc", s2 = "acb"
-Output: 1
-Explanation: The longest common substrings are "a", "b", "c" all having length 1.
-
-```
-
-```
-Input: s1 = "YZ", s2 = "yz"
-Output: 0
-Explanation: Comparison is case-sensitive, so 'Y' ≠ 'y' and 'Z' ≠ 'z'. Hence, no common substring exists.
-```
+_Description not available._
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** N/A  
+**Runtime:** 0.67 s  
 **Memory:** N/A  
-**Submitted:** 2026-10-19T16:53:42.766Z  
+**Submitted:** 2026-12-20T18:03:13.883Z  
 
 ```java
 class Solution {
