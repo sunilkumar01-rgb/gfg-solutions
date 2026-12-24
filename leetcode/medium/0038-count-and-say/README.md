@@ -57,8 +57,8 @@ This is the base case.
 
 **Language:** Java  
 **Runtime:** 5 ms (beats 79.56%)  
-**Memory:** 42.7 MB (beats 36.14%)  
-**Submitted:** 2026-12-24T10:18:58.476Z  
+**Memory:** 42.5 MB (beats 65.36%)  
+**Submitted:** 2026-12-24T10:21:50.380Z  
 
 ```java
 class Solution {
