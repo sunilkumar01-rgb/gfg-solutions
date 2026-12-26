@@ -23,9 +23,9 @@ Explanation: Buy the stock on day 3 and sell it on day 4 => 4 - 2 = 2. Maximum P
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.1 s  
+**Runtime:** 0.11 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-26T06:10:48.728Z  
+**Submitted:** 2026-12-26T06:13:11.609Z  
 
 ```java
 class Solution {
