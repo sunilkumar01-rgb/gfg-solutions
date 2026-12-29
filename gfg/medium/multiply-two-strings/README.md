@@ -27,7 +27,7 @@ Explanation: Anything multiplied by 0 is equal to 0.
 **Language:** Java  
 **Runtime:** 0.14 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-29T11:46:57.669Z  
+**Submitted:** 2026-12-29T11:53:46.535Z  
 
 ```java
 class Solution {
