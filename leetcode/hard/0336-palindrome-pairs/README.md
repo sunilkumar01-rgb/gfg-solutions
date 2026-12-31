@@ -58,9 +58,9 @@ Explanation: The palindromes are ["a","a"]
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1355 ms (beats 42.22%)  
-**Memory:** 60.4 MB (beats 60.90%)  
-**Submitted:** 2026-12-31T08:44:08.970Z  
+**Runtime:** 1368 ms (beats 32.88%)  
+**Memory:** 60.5 MB (beats 53.42%)  
+**Submitted:** 2026-12-31T08:53:11.822Z  
 
 ```java
 import java.util.*;
