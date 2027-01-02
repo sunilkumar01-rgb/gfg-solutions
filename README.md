@@ -4,7 +4,7 @@
 
 # Coding Solutions
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-708-blue?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Total_Solved-709-blue?style=for-the-badge)
 ![Streak](https://img.shields.io/badge/Streak-50_days-orange?style=for-the-badge)
 ![Last Synced](https://img.shields.io/badge/Last_Synced-2027--01--02-green?style=for-the-badge)
 
@@ -19,15 +19,15 @@
 | Difficulty | Solved |
 |:---:|:---:|
 | 🟢 Easy | **215** |
-| 🟡 Medium | **376** |
+| 🟡 Medium | **377** |
 | 🔴 Hard | **117** |
-| **Total** | **708** |
+| **Total** | **709** |
 
 ## 🛠️ Languages
 
 | Language | Solutions |
 |:---:|:---:|
-| Java | **704** |
+| Java | **705** |
 | C++ | **4** |
 
 ## 📂 Repository Structure
